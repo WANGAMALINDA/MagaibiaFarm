@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/MagaibiaFarm/static/css/main.e6c13ad2.css",
+    "main.js": "/MagaibiaFarm/static/js/main.9130532e.js",
+    "static/js/453.e38539ed.chunk.js": "/MagaibiaFarm/static/js/453.e38539ed.chunk.js",
+    "index.html": "/MagaibiaFarm/index.html",
+    "main.e6c13ad2.css.map": "/MagaibiaFarm/static/css/main.e6c13ad2.css.map",
+    "main.9130532e.js.map": "/MagaibiaFarm/static/js/main.9130532e.js.map",
+    "453.e38539ed.chunk.js.map": "/MagaibiaFarm/static/js/453.e38539ed.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.9130532e.js"
+  ]
+}
